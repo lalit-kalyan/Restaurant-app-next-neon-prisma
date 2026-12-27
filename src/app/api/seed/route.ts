@@ -1,7 +1,7 @@
 import prisma from "@/utils/connect";
 import { NextResponse } from "next/server";
 
-export const categoriesData = [
+const categoriesData = [
   {
     slug: "pizzas",
     title: "Cheesy Pizzas",
@@ -39,7 +39,7 @@ export const categoriesData = [
   },
 ];
 
-export const productsData = [
+const productsData = [
   // --- PIZZAS (10 Items) ---
   {
     title: "Sicilian",
