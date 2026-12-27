@@ -12,6 +12,8 @@ const getData = async (id: string): Promise<ProductType> => {
   return { ...product, price: Number(product.price) };
 };
 
+export const dynamic = "force-dynamic";
+
 const SingleProductPage = async ({ params }: { params: { id: string } }) => {
   const singleProduct = await getData(params.id);
 

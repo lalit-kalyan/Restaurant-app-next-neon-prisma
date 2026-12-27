@@ -12,6 +12,8 @@ const getData = async (): Promise<MenuType> => {
   }
 };
 
+export const dynamic = "force-dynamic";
+
 const MenuPage = async () => {
   const menu = await getData();
 

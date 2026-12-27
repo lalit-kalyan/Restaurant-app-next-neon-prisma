@@ -20,6 +20,8 @@ type Props = {
   params: { category: string };
 };
 
+export const dynamic = "force-dynamic";
+
 const CategoryPage = async ({ params }: Props) => {
   const products = await getData(params.category);
   const formattedCategory =
